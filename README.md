@@ -2,8 +2,6 @@
 
 <img width="100%" src="./banner.svg" alt="Niranjana J, Full-Stack and AI Developer"/>
 
-<h3>I turn ideas into working products, from backend to AI.</h3>
-
 <a href="https://portfolio-niranjana-j.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/niranjanaj/"><img src="https://img.shields.io/badge/Let%27s%20Talk-1D4ED8?style=for-the-badge" alt="Let's Talk"/></a>
 <a href="https://www.kaggle.com/niranjanajayabal"><img src="https://img.shields.io/badge/Kaggle-0F172A?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
@@ -13,26 +11,7 @@
 
 ## What I Build
 
-<table>
-<tr>
-<td width="25%" align="center" valign="top">
-<b>Full-Stack Apps</b><br>
-<sub>Web products from interface to database</sub>
-</td>
-<td width="25%" align="center" valign="top">
-<b>Backend &amp; APIs</b><br>
-<sub>FastAPI and Express services with authentication</sub>
-</td>
-<td width="25%" align="center" valign="top">
-<b>AI Solutions</b><br>
-<sub>LLM, voice and computer vision features</sub>
-</td>
-<td width="25%" align="center" valign="top">
-<b>Data &amp; Automation</b><br>
-<sub>Dashboards and workflows that save manual work</sub>
-</td>
-</tr>
-</table>
+<img width="100%" src="./services.svg" alt="Full-stack apps, backend and APIs, AI solutions, data and automation"/>
 
 ## Featured Projects
 
