@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E40AF&height=200&section=header&text=Niranjana%20J&fontSize=44&fontColor=FFFFFF&fontAlignY=42&desc=AI%20%26%20Machine%20Learning%20Engineer&descSize=18&descAlignY=70" alt="Niranjana J, AI and Machine Learning Engineer"/>
+<img width="100%" src="./banner.svg" alt="Niranjana J, Full-Stack and AI Developer"/>
 
-<h3>I turn AI ideas into working products.</h3>
+<h3>I turn ideas into working products, from backend to AI.</h3>
 
 <a href="https://portfolio-niranjana-j.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/niranjanaj/"><img src="https://img.shields.io/badge/Let%27s%20Talk-1D4ED8?style=for-the-badge" alt="Let's Talk"/></a>
@@ -16,20 +16,20 @@
 <table>
 <tr>
 <td width="25%" align="center" valign="top">
-<b>Computer Vision</b><br>
-<sub>Image classification, pose tracking and webcam feedback</sub>
+<b>Full-Stack Apps</b><br>
+<sub>Web products from interface to database</sub>
 </td>
 <td width="25%" align="center" valign="top">
-<b>LLM &amp; Voice AI</b><br>
-<sub>Assistants that listen, understand and respond</sub>
+<b>Backend &amp; APIs</b><br>
+<sub>FastAPI and Express services with authentication</sub>
 </td>
 <td width="25%" align="center" valign="top">
-<b>Automation</b><br>
-<sub>Workflows that learn from human corrections</sub>
+<b>AI Solutions</b><br>
+<sub>LLM, voice and computer vision features</sub>
 </td>
 <td width="25%" align="center" valign="top">
-<b>Data &amp; Deployment</b><br>
-<sub>SQL, Power BI, web apps and APIs</sub>
+<b>Data &amp; Automation</b><br>
+<sub>Dashboards and workflows that save manual work</sub>
 </td>
 </tr>
 </table>
@@ -113,7 +113,7 @@
 
 <div align="center">
 
-### Have a problem that AI could solve?
+### Have an idea or a problem to solve?
 
 Tell me what you're trying to do, and let's map out how to build it.
 
